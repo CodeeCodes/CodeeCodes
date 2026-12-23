@@ -14,6 +14,14 @@ Plan a sea passage on a chart, with courses, arrival time, fuel, and the wind an
 
 **[Open Passage Planner](https://codeecodes.github.io/passage-planner/)** · [Code](https://github.com/CodeeCodes/passage-planner)
 
+## Stern To
+
+<a href="https://codeecodes.github.io/stern-to/"><img src="https://raw.githubusercontent.com/CodeeCodes/portfolio_2022/main/src/assets/photos/stern_to.webp" alt="Stern To showing a yacht backing into a berth between other yachts"></a>
+
+A game about backing a 50 metre yacht into a tight berth, with two engines, a bow thruster and the wind against you. Every scratch goes on the bill.
+
+**[Play Stern To](https://codeecodes.github.io/stern-to/)** · [Code](https://github.com/CodeeCodes/stern-to)
+
 ## More projects
 
 <table>
